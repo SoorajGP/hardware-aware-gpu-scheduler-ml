@@ -1,0 +1,169 @@
+{
+  "name": "Southern Region demand",
+  "version": "grid-1",
+  "unit": "MW",
+  "weights": [
+    -0.03034697231888199,
+    0.7014750195432357,
+    0.3244127436460273,
+    0.004384373287408968,
+    0.028382127002485213,
+    -0.1293703284199048
+  ],
+  "method": "ridge",
+  "train": 1200,
+  "calibration": 312,
+  "test": 320,
+  "band": 2265.4949227933394,
+  "date": "2019-03-24",
+  "forecast": [
+    {
+      "hour": 0,
+      "mw": 44338,
+      "observed": 45490,
+      "band": 2265
+    },
+    {
+      "hour": 1,
+      "mw": 43263,
+      "observed": 44457,
+      "band": 2265
+    },
+    {
+      "hour": 2,
+      "mw": 42607,
+      "observed": 43717,
+      "band": 2265
+    },
+    {
+      "hour": 3,
+      "mw": 42170,
+      "observed": 43407,
+      "band": 2265
+    },
+    {
+      "hour": 4,
+      "mw": 42387,
+      "observed": 43761,
+      "band": 2265
+    },
+    {
+      "hour": 5,
+      "mw": 43481,
+      "observed": 44498,
+      "band": 2265
+    },
+    {
+      "hour": 6,
+      "mw": 43924,
+      "observed": 44601,
+      "band": 2265
+    },
+    {
+      "hour": 7,
+      "mw": 44777,
+      "observed": 44559,
+      "band": 2265
+    },
+    {
+      "hour": 8,
+      "mw": 44737,
+      "observed": 44128,
+      "band": 2265
+    },
+    {
+      "hour": 9,
+      "mw": 45897,
+      "observed": 44834,
+      "band": 2265
+    },
+    {
+      "hour": 10,
+      "mw": 46069,
+      "observed": 44681,
+      "band": 2265
+    },
+    {
+      "hour": 11,
+      "mw": 46017,
+      "observed": 44796,
+      "band": 2265
+    },
+    {
+      "hour": 12,
+      "mw": 45990,
+      "observed": 44811,
+      "band": 2265
+    },
+    {
+      "hour": 13,
+      "mw": 45437,
+      "observed": 44338,
+      "band": 2265
+    },
+    {
+      "hour": 14,
+      "mw": 45374,
+      "observed": 44248,
+      "band": 2265
+    },
+    {
+      "hour": 15,
+      "mw": 45863,
+      "observed": 44359,
+      "band": 2265
+    },
+    {
+      "hour": 16,
+      "mw": 45181,
+      "observed": 43974,
+      "band": 2265
+    },
+    {
+      "hour": 17,
+      "mw": 43745,
+      "observed": 42436,
+      "band": 2265
+    },
+    {
+      "hour": 18,
+      "mw": 42637,
+      "observed": 40709,
+      "band": 2265
+    },
+    {
+      "hour": 19,
+      "mw": 45208,
+      "observed": 43559,
+      "band": 2265
+    },
+    {
+      "hour": 20,
+      "mw": 44827,
+      "observed": 43950,
+      "band": 2265
+    },
+    {
+      "hour": 21,
+      "mw": 45742,
+      "observed": 45150,
+      "band": 2265
+    },
+    {
+      "hour": 22,
+      "mw": 46646,
+      "observed": 46419,
+      "band": 2265
+    },
+    {
+      "hour": 23,
+      "mw": 45534,
+      "observed": 45253,
+      "band": 2265
+    }
+  ],
+  "mae": 1023.8970104676727,
+  "baseline_mae": 1316.3218437500002,
+  "coverage": 0.940625,
+  "input_sha256": "4d50e8abaaea45d399dd0b2713644314a4fb86f9ef8707d2bb4da0eb674167bc"
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "name": "Alibaba pods",
+    "repo": "alibaba/clusterdata",
+    "path": "cluster-trace-gpu-v2023/csv/openb_pod_list_default.csv",
+    "file": "pods.csv",
+    "source_blob": "bd82505791c723c5b11486ef457fb338529912c0",
+    "terms": "Research and study use"
+  },
+  {
+    "name": "Alibaba nodes",
+    "repo": "alibaba/clusterdata",
+    "path": "cluster-trace-gpu-v2023/csv/openb_node_list_gpu_node.csv",
+    "file": "nodes.csv",
+    "source_blob": "79f9477a5d4f005c44ea721c18490e91cfd5e8b4",
+    "terms": "Research and study use"
+  },
+  {
+    "name": "Gavel throughput profiles",
+    "repo": "stanford-futuredata/gavel",
+    "path": "scheduler/simulation_throughputs.json",
+    "file": "profiles.json",
+    "source_blob": "b8a07356c9ac9ab55c826361d4b8fa219f448ab8",
+    "terms": "MIT; Stanford Future Data Systems"
+  },
+  {
+    "name": "Southern Region hourly demand",
+    "repo": "Deducinnamoroll/Grid-Sentinel",
+    "path": "Dataset/study1_hourly.csv",
+    "file": "demand.csv",
+    "source_blob": "733f2b0607c8acb47b5fe65ea199f02723c3ad91",
+    "terms": "CC BY-SA 4.0; Halcyon Vector / Grid-Sentinel; upstream India Hourly Load (Twinkle0705). Derived subset under CC BY-SA 4.0."
+  }
+]

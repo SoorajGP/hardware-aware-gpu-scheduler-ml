@@ -1,0 +1,23 @@
+{
+  "name": "Trace residence time",
+  "version": "trace-1",
+  "unit": "seconds",
+  "groups": {
+    "*": 3941,
+    "LS:1:1000:4000": 4057.0,
+    "LS:1": 4000.5,
+    "LS:1:1000:12000": 115,
+    "Burstable:1:1000:12000": 3656.5,
+    "Burstable:1": 3658.0,
+    "LS:1:1000:16000": 3621.0
+  },
+  "calibration_s": 21543.5,
+  "train": 117,
+  "calibration": 31,
+  "test": 34,
+  "cutoff": 12522456,
+  "mae": 2475.294117647059,
+  "baseline_mae": 2560.264705882353,
+  "coverage": 1,
+  "input_sha256": "968da53a408ee27ba604b5866c96d644d12f6ca039229f1da01fd6110bf6f31c"
+}

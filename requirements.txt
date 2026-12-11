@@ -1,0 +1,14 @@
+fastapi==0.141.1
+starlette==1.6.0
+uvicorn==0.52.4
+anyio==4.15.0
+annotated-doc==0.0.5
+typing-extensions==4.16.0
+typing-inspection==0.4.5
+annotated-types==0.8.0
+pydantic==2.14.3
+pydantic-core==2.50.4
+h11==0.16.0
+click==8.5.0
+colorama==0.4.6
+idna==3.19
